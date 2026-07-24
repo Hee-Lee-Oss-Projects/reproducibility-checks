@@ -1,0 +1,30 @@
+{
+  "id": "reproducibility-checks-barriers-guide-005",
+  "title": "Common reproducibility barriers guide",
+  "project": "reproducibility-checks",
+  "type": "research",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": [
+    "open-science",
+    "reproducibility",
+    "metascience"
+  ],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Documenting common barriers helps authors avoid them.",
+  "objective": "Write a guide to common reproducibility barriers found in assessments and how to avoid them.",
+  "acceptanceCriteria": [
+    "Summarizes common barriers with evidence from assessments",
+    "Actionable avoidance guidance for authors",
+    "Cites sources",
+    "CC-BY-4.0 header"
+  ],
+  "output": "deliverables/reproducibility-checks-barriers-guide-005.md",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

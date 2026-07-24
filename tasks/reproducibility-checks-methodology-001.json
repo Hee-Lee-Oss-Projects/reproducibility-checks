@@ -1,0 +1,30 @@
+{
+  "id": "reproducibility-checks-methodology-001",
+  "title": "Reproducibility-assessment methodology + report template",
+  "project": "reproducibility-checks",
+  "type": "research",
+  "lane": "donated",
+  "priority": "high",
+  "domain": [
+    "open-science",
+    "reproducibility",
+    "metascience"
+  ],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Consistent, fair assessment needs a documented method.",
+  "objective": "Define how reproducibility is assessed (artifact availability, environment, does-it-run, results-stated) and a report template.",
+  "acceptanceCriteria": [
+    "Defines the assessment dimensions and evidence required",
+    "Assesses availability/runnability, not scientific validity",
+    "Includes a report template",
+    "CC-BY-4.0 header"
+  ],
+  "output": "deliverables/reproducibility-checks-methodology-001.md",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

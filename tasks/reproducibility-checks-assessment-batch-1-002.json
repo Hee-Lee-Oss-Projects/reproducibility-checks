@@ -1,0 +1,30 @@
+{
+  "id": "reproducibility-checks-assessment-batch-1-002",
+  "title": "Reproducibility assessments: batch 1 (open papers)",
+  "project": "reproducibility-checks",
+  "type": "research",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": [
+    "open-science",
+    "reproducibility",
+    "metascience"
+  ],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Assessments must cover real, openly-available papers.",
+  "objective": "Assess a batch of openly-available papers for reproducibility following the methodology, one report each.",
+  "acceptanceCriteria": [
+    ">=5 assessments of openly-available papers, each following the template",
+    "Each cites the exact artifacts examined",
+    "Fair, evidence-based, no validity judgments",
+    "CC-BY-4.0 header"
+  ],
+  "output": "deliverables/reproducibility-checks-assessment-batch-1-002.md",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

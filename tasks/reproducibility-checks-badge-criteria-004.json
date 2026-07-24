@@ -1,0 +1,29 @@
+{
+  "id": "reproducibility-checks-badge-criteria-004",
+  "title": "Reproducibility badge criteria",
+  "project": "reproducibility-checks",
+  "type": "research",
+  "lane": "donated",
+  "priority": "low",
+  "domain": [
+    "open-science",
+    "reproducibility",
+    "metascience"
+  ],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "Clear criteria make results comparable.",
+  "objective": "Define transparent badge criteria (e.g. available / runs / results-match) derived from the methodology.",
+  "acceptanceCriteria": [
+    "Defines clear, tiered criteria",
+    "Maps to the assessment dimensions",
+    "CC-BY-4.0 header"
+  ],
+  "output": "deliverables/reproducibility-checks-badge-criteria-004.md",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}
